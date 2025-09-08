@@ -1,0 +1,40 @@
+body{
+    background-image: url('v1016-b-09.jpg');
+   
+}
+
+head{
+    background: grey;
+}
+
+
+.foto:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+#menu{
+
+
+
+
+padding:18px ;
+}
+a {
+    color: silver;
+    text-decoration: none;
+    font-weight: bolder;
+    padding: 5px;
+      display:flex;
+
+
+}
+
+
+
+
+.botao-animado:hover {
+  box-shadow: 0 0 15px blueviolet;
+  display: flex;
+flex-direction: row;
+justify-content: space-between
+}
